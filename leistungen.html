@@ -806,6 +806,27 @@ h1 span,
     animation: none !important;
   }
 }
+
+/* Individualtraining – Trainingsfoto */
+#individualtraining .content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, .85fr);
+  gap: 30px;
+  align-items: center;
+}
+.training-photo { margin: 0; min-width: 0; }
+.training-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+@media (max-width: 1000px) {
+  #individualtraining .content-grid { grid-template-columns: 1fr; gap: 24px; }
+  .training-photo { max-width: 480px; width: 100%; margin-inline: auto; }
+}
+
 </style>
 
 </head>
@@ -974,6 +995,9 @@ h1 span,
               </a>
 
             </div>
+            <figure class="training-photo">
+              <img src="assets/individualtraining-ffa.webp" alt="Trainer der Frey Football Academy begleitet einen Spieler bei einer technischen Übung mit Ball" width="1536" height="2048" loading="lazy" decoding="async">
+            </figure>
           </div>
         </div>
       </article>
